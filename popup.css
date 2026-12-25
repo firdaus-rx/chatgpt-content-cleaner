@@ -1,0 +1,31 @@
+* { box-sizing: border-box; }
+body { width: 410px; margin: 0; color: #202938; background: #f5f7fb; font: 13px/1.45 Arial, sans-serif; }
+.app { padding: 16px; }
+header { display: flex; align-items: center; gap: 11px; margin-bottom: 13px; }
+.logo { width: 39px; height: 39px; display: grid; place-items: center; border-radius: 11px; background: #1976d2; color: white; font-weight: 700; }
+h1 { font-size: 17px; margin: 0; }
+header p { margin: 2px 0 0; color: #697586; font-size: 11px; }
+.notice { padding: 9px 10px; border-radius: 7px; background: #eaf2fc; color: #31577e; font-size: 11px; margin-bottom: 9px; }
+button { border: 0; border-radius: 8px; padding: 10px; cursor: pointer; font-weight: 700; font-size: 12px; }
+button:disabled { opacity: .55; cursor: wait; }
+.full { width: 100%; }
+.primary { color: white; background: #1976d2; }
+.primary:hover { background: #125fae; }
+.secondary { color: #1d4f83; background: #e4eef9; }
+.secondary:hover { background: #d5e5f6; }
+.meta { display: flex; justify-content: space-between; gap: 8px; color: #738094; font-size: 10px; padding: 7px 0; }
+label:not(.check) { display: block; font-weight: 700; margin: 8px 0 6px; }
+textarea { display: block; width: 100%; min-height: 190px; resize: vertical; border: 1px solid #d5dce6; border-radius: 8px; padding: 10px; background: white; color: #202938; font: 11px/1.5 ui-monospace, SFMono-Regular, Consolas, monospace; outline: none; }
+textarea:focus { border-color: #1976d2; box-shadow: 0 0 0 2px #1976d21c; }
+.options { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 10px; padding: 11px 0 2px; }
+.check { display: flex; align-items: flex-start; gap: 6px; color: #485465; font-size: 11px; }
+.check.wide { grid-column: 1 / -1; }
+#replace { margin-top: 10px; }
+.check input { margin: 2px 0 0; accent-color: #1976d2; }
+.buttons { display: flex; gap: 8px; margin: 12px 0 7px; }
+.buttons button { flex: 1; }
+.hint { margin: 0; color: #738094; font-size: 10px; }
+.debug { margin-top: 12px; border: 1px solid #d5dce6; border-radius: 8px; padding: 8px 10px; background: #fff; }
+.debug summary { cursor: pointer; font-weight: 700; font-size: 11px; color: #485465; }
+.debug pre { max-height: 190px; overflow: auto; background: #f2f4f8; border-radius: 6px; padding: 8px; margin: 6px 0 0; font: 10px/1.45 ui-monospace, SFMono-Regular, Consolas, monospace; white-space: pre-wrap; word-break: break-all; }
+#copyDiag { margin: 8px 0 4px; padding: 7px; }

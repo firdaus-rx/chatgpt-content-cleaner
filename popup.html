@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChatGPT Content Cleaner</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="logo">CC</div>
+      <div>
+        <h1>Content Cleaner</h1>
+        <p>Deteksi editor Blogger, termasuk iframe.</p>
+      </div>
+    </header>
+
+    <div class="notice">Buka halaman editor postingan Blogger terlebih dahulu, lalu klik tombol di bawah.</div>
+    <button id="capture" class="primary full">Ambil HTML dari Blogger</button>
+    <div class="meta">
+      <span id="status" role="status">Menunggu editor Blogger.</span>
+      <span id="count">0 karakter</span>
+    </div>
+
+    <label for="result">HTML hasil pembersihan</label>
+    <textarea id="result" spellcheck="false" placeholder="HTML postingan akan ditangkap dari editor Blogger..."></textarea>
+
+    <section class="options" aria-label="Opsi pembersihan">
+      <label class="check"><input id="removeHeadingMarks" type="checkbox" checked> Hapus penanda heading Markdown (#)</label>
+      <label class="check"><input id="removeMarkdown" type="checkbox" checked> Hapus penanda bold/italic Markdown</label>
+      <label class="check"><input id="removeRules" type="checkbox" checked> Hapus garis pemisah Markdown</label>
+      <label class="check"><input id="normalizeSpacing" type="checkbox" checked> Rapikan baris kosong</label>
+      <label class="check wide"><input id="autoReplace" type="checkbox" checked> Ganti otomatis di editor setelah diambil</label>
+    </section>
+
+    <button id="replace" class="primary full">Ganti Konten di Blogger</button>
+    <div class="buttons">
+      <button id="clean" class="secondary">Bersihkan ulang</button>
+      <button id="copy" class="secondary">Salin HTML (cadangan)</button>
+    </div>
+    <p class="hint">Konten bersih langsung ditulis ulang ke editor Blogger tanpa copy-paste manual. Tabel, gambar, dan format lain ikut dipertahankan karena seluruh HTML ditulis kembali.</p>
+
+    <details class="debug">
+      <summary>Diagnostik (buka jika ada masalah)</summary>
+      <button id="copyDiag" type="button" class="secondary full">Salin Diagnostik</button>
+      <pre id="debug">Belum ada data. Klik Ambil HTML atau Ganti Konten.</pre>
+    </details>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

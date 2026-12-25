@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "ChatGPT Content Cleaner for Blogger",
+  "version": "1.6.2",
+  "description": "Deteksi dan bersihkan konten langsung dari editor postingan Blogger.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "ChatGPT Content Cleaner"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "clipboardWrite"
+  ]
+}
